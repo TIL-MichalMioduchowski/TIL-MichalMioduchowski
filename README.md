@@ -1,130 +1,73 @@
-### Headings
+### Hi, I'm Rosh👋
+> Helping people make sense of their data 
+- **Data Analytics Consultant** at [The information Lab](https://www.theinformationlab.co.uk/)
+- Experienced in building interactive dashboards and automated reports
+- Skills: Data Analysis, Data Visualisation, Data Transformation, Tableau, PBI, Alteryx
+- BSc in *Biological Sciences* from The University of Warwick
 
-# H1
-## H2
-### H3
-#### H4
-##### H5
-###### H6
+`X Viz of The Days` <br>
+`Recognised for ....` <br>
+`Awarded... ` <br>
 
----
-
-### Text Formatting 
-
-**Bold text** <br>
-*Italic text* <br>
-~~Strikethrough~~ <br>
-- Bullet point 
-- Also a bullet point
-
-1. Step One
-2. Step Two
-   
-> Blockquote
-
-`Inline code`
-   
----
-
-
-### Images & GIFs
-
-Basic Image: <br>
-![Image](https://static.wikia.nocookie.net/floppapedia-revamped/images/6/60/NoahBanan.png/revision/latest/thumbnail/width/360/height/360?cb=20230724085059)
-
-GIF: <br>
-![GIF](https://media.tenor.com/lfDATg4Bhc0AAAAM/happy-cat.gif)
-
-Reizeable Image / GIF: <br>
-<img src="https://media.tenor.com/lfDATg4Bhc0AAAAM/happy-cat.gif" width="50"/>
-
----
-
-### Links & Badges 
-Standard Link: [intter md-badges](https://github.com/inttter/md-badges)
-
-Badges by Shields.io:
-
-![Python](https://img.shields.io/badge/Python-yellow?logo=python)
-![SQL](https://img.shields.io/badge/SQL-blue?logo=mysql)
-![Tableau](https://img.shields.io/badge/Tableau-blue?logo=tableau)
-![PowerBI](https://img.shields.io/badge/PowerBI-yellow?logo=powerbi)
-
----
-
-### GitHub Stats
-
-Streak: <br>
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=roshkhan2000)
-
-Profile View Counter: <br>
-![Views](https://komarev.com/ghpvc/?username=roshkhan2000)
-
----
-
-### Tables 
-| Skill    | Level |
-|----------|-------|
-| SQL      | 1     |
-| Tableau  | 2     |
-| Python   | 3     |
-
----
-
-### Code Blocks 
-
-Use `SELECT * FROM table`
-
-```sql
-SELECT name FROM users;
-```
-
-```python
-print("Hello World")
-```
-
----
-
-### Advanced Layout (HTML) 
-
-Text central alignment:
-<div align="center">
-  <p> Hello 👋</p>
-</div>
-
-Image horizontal alignment:
-<div align="center">
-  <img src="https://pbs.twimg.com/profile_images/1764998213667274752/Ucq6q_y9_400x400.jpg" width="25%">
-  <img src="https://pbs.twimg.com/profile_images/1764998213667274752/Ucq6q_y9_400x400.jpg" width="25%">
-   <img src="https://pbs.twimg.com/profile_images/1764998213667274752/Ucq6q_y9_400x400.jpg" width="25%">
-
-</div>
-
----
-
-### Collapsible Sections
-
-<details>
-<summary>📁 My Projects</summary>
 <br>
-   
-- Project A
-- Project B
-- Project C
 
-</details>
+<div align="left">
+  <img src="https://img.shields.io/badge/snowflake-28A0E5?style=for-the-badge&logo=snowflake&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/dbt-FF8200?style=for-the-badge&logo=dbt&logoColor=white">
+  <img src="https://img.shields.io/badge/Alteryx-00A3CC?style=for-the-badge&logo=tableau&logoColor=white">
+  <img src="https://img.shields.io/badge/power_automate-0067B8?style=for-the-badge&logo=microsoft&logoColor=black">
+  <img src="https://img.shields.io/badge/Tableau-0052CC?style=for-the-badge&logo=tableau&logoColor=white">
+  <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=power-bi&logoColor=black">
+  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54">
+<div>
 
-<!--
-**TIL-MichalMioduchowski/TIL-MichalMioduchowski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Certifications 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="left">
+    <img src="https://images.credly.com/size/340x340/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png" width="12.5%">
+    <img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width="12.5%">
+    <img src="https://images.credly.com/size/340x340/images/de878f56-515d-40e5-b102-e667192c6f08/Certification_Designer_Advanced.png" width="12.5%">
+    <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" width="12.5%">
+    <img src="https://templates.images.credential.net/16377649693790199922879811460604.png" width="12.5%">
+    <img src="https://github.com/user-attachments/assets/ba531a69-0983-472a-afe5-4ec956cf5de6" width="12.5%">
+<div>
+
+---
+
+### Projects
+
+| Name                  | Description                                                                 | Tools                                   | Skills                          |
+|-----------------------|-----------------------------------------------------------------------------|-----------------------------------------|---------------------------------|
+| [F1 Visualisation](www.google.com)      | Built a dashboard analysing Formula 1 race performance. | Tableau, Tableau Prep, Excel | Data Visualization, Analytics, Dashboard Design |
+| [API Pipeline](www.google.com)          | Developed an automated pipeline ETL data from REST APIs. | Alteryx, Python, REST APIs   | ETL Development, Automation, Data Integration |
+| [Bookstore WebScraping](www.google.com) | Created a web scraper to collect data from online bookstores. | Python, BeautifulSoup | Web Scraping, Data Cleaning, Scripting |
+| [SQL Staging](www.google.com)           | Designed and maintained staging tables to prepare raw data for analytics. | SQL Server, Snowflake, dbt | Data Modeling, Data Warehousing |
+
+---
+
+### Vizzes
+
+<div align="center">
+<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/KevinandKenDoingCoolStuffinTableau/KevinandKenDoingCoolStuffinTableau">
+<img src="https://public.tableau.com/static/images/Ke/KevinandKenDoingCoolStuffinTableau/KevinandKenDoingCoolStuffinTableau/4_3.png" width="40%"> 
+
+<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/MakeOverMonday2023Week35/Dashboard">
+<img src="https://public.tableau.com/static/images/Ma/MakeOverMonday2023Week35/Dashboard/4_3.png" width="40%">
+
+<br>
+
+<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/MoM2024Wk52/Dashboard">
+<img src="https://public.tableau.com/static/images/Mo/MoM2024Wk52/Dashboard/4_3.png" width="40%">
+
+<a href="https://public.tableau.com/app/profile/roshaan.khan/viz/WOW2022Week22MLBHallofFamersRanks/Dashboard1">
+<img src="https://public.tableau.com/static/images/WO/WOW2022Week22MLBHallofFamersRanks/Dashboard1/4_3.png" width="40%">
+<div>
+
+---
+
+### Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/rosh-k-/) [![Email](https://img.shields.io/badge/Email-name@gmail.com-red?logo=gmail)](mailto:name@gmail.com)
